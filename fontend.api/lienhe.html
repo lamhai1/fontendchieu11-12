@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Liên hệ – ICO</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS chung -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .contact-header { text-align: center; margin-bottom: 30px; }
+        .contact-info { max-width: 700px; margin: auto; }
+        .contact-info p { margin: 10px 0; font-size: 17px; }
+        .social-icons img { width: 40px; margin-right: 10px; vertical-align: middle; }
+        .back-home { margin-top: 30px; display: block; text-align: center; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <!-- TOP BAR -->
+<div class="top-bar">
+    📞 Hotline: 0822.314.555  
+    <a href="#dangky">Đăng ký tìm hiểu</a>
+</div>
+
+<!-- MENU -->
+<nav>
+    <ul>
+        <li><a>Trang chủ</a></li>
+
+        <!-- Du học -->
+        <li>
+            <a onclick="toggleMenu('duhocMenu','arrow1')">Du học 
+                <span id="arrow1" class="arrow">▶</span>
+            </a>
+
+            <ul id="duhocMenu" class="submenu">
+                <li>
+                    <a onclick="toggleNested(event,'ducNested','arrowDuc')">
+                        Du học nghề Đức 
+                        <span id="arrowDuc" class="arrow">▶</span>
+                    </a>
+                    <ul id="ducNested" class="nested">
+                        <li><a>Điều dưỡng</a></li>
+                        <li><a>Nhà hàng – KS</a></li>
+                        <li><a>Điện – Cơ khí</a></li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a onclick="toggleNested(event,'nhatNested','arrowNhat')">
+                        Du học Nhật Bản 
+                        <span id="arrowNhat" class="arrow">▶</span>
+                    </a>
+                    <ul id="nhatNested" class="nested">
+                        <li><a>THPT</a></li>
+                        <li><a>CĐ – Đại học</a></li>
+                        <li><a>Vừa học vừa làm</a></li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a onclick="toggleNested(event,'hanNested','arrowHan')">
+                        Du học Hàn Quốc 
+                        <span id="arrowHan" class="arrow">▶</span>
+                    </a>
+                    <ul id="hanNested" class="nested">
+                        <li><a>Trường tiếng</a></li>
+                        <li><a>Đại học</a></li>
+                        <li><a>Cao học</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+
+        <!-- Xuất khẩu lao động có nested -->
+        <li>
+            <a onclick="toggleNested(event,'xkldNested','arrowXKLD')">
+                Xuất khẩu lao động 
+                <span id="arrowXKLD" class="arrow">▶</span>
+            </a>
+            <ul id="xkldNested" class="nested">
+                <li><a>Nhật Bản</a></li>
+                <li><a>Hàn Quốc</a></li>
+                <li><a>Đài Loan</a></li>
+                <li><a>Châu Âu</a></li>
+            </ul>
+        </li>
+
+        <li><a href="hoatdong.html">Hoạt động</a></li>
+         <li><a href="lienhe.html">Liên hệ</a></li>
+
+        <li><a href="#dangky" style="color:#ff6600; font-weight:bold;">Đăng ký</a></li>
+
+        <li class="search-box">
+            <input type="text" id="searchInput" placeholder="Tìm kiếm..." onkeyup="searchMenu()">
+        </li>
+    </ul>
+</nav>
+
+
+    <h1 class="contact-header">📞 LIÊN HỆ – ICO GROUP</h1>
+
+    <div class="contact-info">
+        <p><strong>CÔNG TY CỔ PHẦN NHÂN LỰC QUỐC TẾ ICO</strong></p>
+        <p>Văn phòng tư vấn: Số 360, đường Phan Đình Phùng, phường Phan Đình Phùng, tỉnh Thái Nguyên.</p>
+        <p>☎️ Hotline: 0822.314.555</p>
+        <p>Email: <a href="mailto:contact@icogroup.vn">contact@icogroup.vn</a></p>
+        <p>Fanpage: <a href="https://www.facebook.com/">ICO Group Facebook</a></p>
+
+        <div class="social-icons">
+            <a href="#"><img src="https://images.seeklogo.com/logo-png/29/1/facebook-icon-logo-png_seeklogo-290339.png" alt="Facebook"></a>
+            <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh5HJHkuziN0PF-CEjdKhElcEAL27me6W3kw&s" alt="Zalo"></a>
+            <a href="#"><img src="https://png.pngtree.com/png-vector/20190319/ourmid/pngtree-vector-web-icon-png-image_847779.jpg" alt="Website"></a>
+        </div>
+    </div>
+
+    <a class="back-home" href="index.html">⬅ Quay lại Trang Chủ</a>
+    <!-- THÔNG TIN -->
+<section style="background:#002b6f; color:white; padding:40px 20px; margin-top:40px;">
+    <h2 style="margin-top:0;">CÔNG TY CỔ PHẦN NHÂN LỰC QUỐC TẾ ICO</h2>
+
+    <p><strong>📌 Địa chỉ:</strong><br>
+        Số 360, đường Phan Đình Phùng, tỉnh Thái Nguyên.
+    </p>
+
+    <p><strong>📞 Hotline:</strong> 0822.314.555</p>
+
+    <p><strong>🌐 Liên hệ:</strong>
+        Facebook | Zalo | Website
+    </p>
+</section>
+
+</body>
+</html>
